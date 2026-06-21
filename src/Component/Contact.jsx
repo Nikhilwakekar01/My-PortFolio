@@ -79,8 +79,15 @@ const Contact = () => {
         <h1 className='text-5xl mt-28 font-mono font-semibold'>Contact</h1>
 
       </div>
-      <div className='flex justify-center mt-20  '>
-        <form onSubmit={handleSubmit} className="flex justify-center flex-col gap-4 w-96  border-2 p-4 py-10 bg-gradient-to-br from-white/10 to-white/5 shadow-[0_20px_50px_rgba(0,0,0,0.6)] border border-white/20   p-6 rounded-xl   backdrop-blur-xl px-10">
+      <div className='md:flex md:justify-center  md:mt-20 border-2 mx-3 '>
+        <div className='text-center m-1 md:w-1/3 md:py-10 mt-6 border'>
+          <span className=' md:w-2/5   md:my-20 font-thin text-center text-base'>Feel free to reach out for collaborations, opportunities, or a quick introduction.
+            I am always open to discussing new ideas, projects, and innovative solutions.
+            Looking forward to meaningful conversations and potential collaborations.
+
+          </span>
+        </div>
+        <form onSubmit={handleSubmit} className="flex justify-center flex-col gap-4 w-full md:w-96  py-10  shadow-[0_20px_50px_rgba(0,0,0,0.6)]    rounded-xl   backdrop-blur-xl px-10 border  ">
           <input
             type="text"
 
@@ -88,7 +95,7 @@ const Contact = () => {
             placeholder="Your Name"
             value={form.user_name}
             onChange={handleChange}
-            className="p-2 border text-black rounded-md  "
+            className="p-2 border text-black rounded-md bg-[#1B1B1B] "
           />
           {errors.user_name && (
             <p className="text-red-500 text-sm">{errors.user_name}</p>
@@ -100,7 +107,7 @@ const Contact = () => {
             placeholder="Your Email"
             value={form.user_email}
             onChange={handleChange}
-            className="p-2 border text-black rounded-md"
+            className="p-2 border text-black rounded-md bg-[#1B1B1B] "
           />
           {errors.user_email && (
             <p className="text-red-500 text-sm">{errors.user_email}</p>
@@ -111,7 +118,7 @@ const Contact = () => {
             placeholder="Your Message"
             value={form.message}
             onChange={handleChange}
-            className="p-2 border text-black rounded-md"
+            className="p-2 border text-black rounded-md bg-[#1B1B1B] "
           />
           {errors.message && (
             <p className="text-red-500 text-sm">{errors.message}</p>

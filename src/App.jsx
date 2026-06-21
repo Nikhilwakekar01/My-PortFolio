@@ -11,28 +11,28 @@ import Contact from "./Component/Contact"
 function App() {
 
   return (
-    < div className="bg-black text-white min-h-screen">
+    < div className=" flex-row justify-center items-center bg-black text-white min-h-screen min-w-full overflow-hidden">
 
       <Element name="home">
-        <section className="min-h-screen border-2 bg-black text-white">
+        <section className="min-h-screen bg-blend-overlay  bg-black text-white ">
           <Home />
         </section>
       </Element>
 
       <Element name="about">
-        <section className="min-h-screen border-2 text-white">
+        <section className="min-h-screen  bg-neutral-950  text-white ">
           <About />
         </section>
       </Element>
 
       <Element name="projects">
-        <section className="min-h-screen border-2 bg-black text-white">
+        <section className="min-h-screen  bg-black bg-blend-multiply text-white ">
           <Project />
         </section>
       </Element>
 
       <Element name="contact">
-        <section className="min-h-screen border-2 bg-black text-white">
+        <section className="min-h-screen   bg-neutral-950 text-white  ">
           <Contact />
         </section>
       </Element>
